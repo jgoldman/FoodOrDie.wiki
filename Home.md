@@ -6,4 +6,4 @@ Welcome to the FoodOrDie wiki!
 - identify an end goal
 - up to 8 flows per person
 - research implementation (tutorials and documentation)
-- research comparables (yelp, zagat/google, urbanspoon)
+- research comparables (yelp, zagat/google, urbanspoon) ~[partial]~
