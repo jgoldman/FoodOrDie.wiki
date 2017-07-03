@@ -26,6 +26,7 @@ Screenshot:
 - location [lockable]
 - type of food [lockable]
 - price [lockable]
+
 CTA: Shake to find a restaurant
 
 Screenshot:
